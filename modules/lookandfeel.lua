@@ -8,8 +8,8 @@
 
 hl.config({
     general = {
-        gaps_in  = 10,
-        gaps_out =  { top = 0, right = 20, bottom = 0, left = 20 },
+        gaps_in  = 2,
+        gaps_out = 4,
 
         border_size = 1,
 
@@ -86,8 +86,8 @@ hl.animation({ leaf = "fadeLayersOut", enabled = true,  speed = 1.39, bezier = "
 hl.animation({ leaf = "workspaces",    enabled = true,  speed = 1.94, bezier = "almostLinear", style = "slide" })
 hl.animation({ leaf = "workspacesIn",  enabled = true,  speed = 2.71, bezier = "almostLinear", style = "slidefade" })
 hl.animation({ leaf = "workspacesOut", enabled = true,  speed = 1.94, bezier = "almostLinear", style = "slidefade" })
-hl.animation({ leaf = "specialWorkspaceIn",  enabled = true,  speed = 2.71, bezier = "almostLinear", style = "slidefadevert -50%" })
-hl.animation({ leaf = "specialWorkspaceOut", enabled = true,  speed = 1.94, bezier = "almostLinear", style = "slidefadevert -50%" })
+hl.animation({ leaf = "specialWorkspaceIn",  enabled = true,  speed = 2.71, bezier = "almostLinear", style = "fade" })
+hl.animation({ leaf = "specialWorkspaceOut", enabled = true,  speed = 1.94, bezier = "almostLinear", style = "fade" })
 hl.animation({ leaf = "zoomFactor",    enabled = true,  speed = 7,    bezier = "quick" })
 
 -----------------------------------------
